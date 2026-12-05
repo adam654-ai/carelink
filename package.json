@@ -1,0 +1,16 @@
+{
+  "name": "hospital-booking",
+  "version": "1.0.0",
+  "description": "Hospital doctor-booking website (Express + SQLite + vanilla JS)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "seed": "node --no-warnings seed.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
