@@ -5,7 +5,8 @@
   "main": "server.js",
   "scripts": {
     "start": "node --no-warnings server.js",
-    "seed": "node --no-warnings seed.js"
+    "seed": "node --no-warnings seed.js",
+    "test": "node --no-warnings --test tests/api.test.js"
   },
   "engines": {
     "node": ">=22.5"
